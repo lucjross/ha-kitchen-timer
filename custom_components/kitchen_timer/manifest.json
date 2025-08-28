@@ -1,0 +1,13 @@
+{
+  "domain": "kitchen_timer",
+  "name": "Kitchen Timer",
+  "documentation": "https://github.com/lucjross/ha-kitchen-timer",
+  "issue_tracker": "https://github.com/lucjross/ha-kitchen-timer/issues",
+  "codeowners": ["@lucjross"],
+  "config_flow": true,
+  "iot_class": "local_push",
+  "version": "1.0.0",
+  "dependencies": ["timer", "number"],
+  "requirements": [],
+  "icon": "icon.png"
+}

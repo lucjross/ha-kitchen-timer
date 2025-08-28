@@ -1,0 +1,20 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "data": {
+          "name": "Name",
+          "unit_of_measurement": "Unit of Measurement"
+        }
+      }
+    }
+  },
+  "selector": {
+    "units": {
+      "options": {
+        "minutes": "Minutes",
+        "seconds": "Seconds"
+      }
+    }
+  }
+}

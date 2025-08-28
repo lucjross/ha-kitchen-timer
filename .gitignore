@@ -1,0 +1,24 @@
+.idea/
+*.iml
+
+# Node.js
+node_modules/
+package-lock.json
+npm-debug.log*
+yarn-error.log
+dist/
+
+# HACS
+custom_components/kitchen_timer/__pycache__/
+
+# Python
+*.pyc
+*.pyo
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# AIs
+.claude

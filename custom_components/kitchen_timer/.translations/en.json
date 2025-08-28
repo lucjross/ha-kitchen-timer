@@ -1,0 +1,12 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "data": {
+          "name": "Name",
+          "unit_of_measurement": "Unit of Measurement"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+start:
+  description: Starts the timer associated with this device, using the value from the input_number.
+  fields:
+    device_id:
+      description: The device to start the timer for.
+      example: "a0d7e5e5c4a3e5d6f5a8c4b3b2a1e5e5"
